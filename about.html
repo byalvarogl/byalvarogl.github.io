@@ -15,168 +15,102 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(calc(100% - clamp(40px,8vw,160px)),1800px);margin:auto}
-
-/* Shared header: same dimensions, logo, navigation and contact dropdown as Work. */
 header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
 .logo{font-size:28px;font-weight:900;letter-spacing:-1.9px;color:var(--blue)}
 nav{display:flex;gap:38px;align-items:center;font-size:13px;font-weight:600}
-nav a:hover{color:var(--blue)}
-nav a.active{color:var(--blue)}
-.contact{position:relative}
-.contact-toggle{border:0;background:none;font:inherit;color:inherit;padding:12px 0;cursor:pointer}
+nav a:hover{color:var(--blue)}nav a.active{color:var(--blue)}
+.contact{position:relative}.contact-toggle{border:0;background:none;font:inherit;color:inherit;padding:12px 0;cursor:pointer}
 .dropdown{display:none;position:absolute;right:0;top:100%;min-width:145px;background:#fff;border:1px solid var(--line);border-radius:7px;padding:8px;box-shadow:0 12px 35px #00000012;z-index:10}
-.contact.open .dropdown{display:block}
-.dropdown a{display:block;padding:10px 11px;font-size:12px}
-.dropdown a:hover{background:#eee}
-
-.intro{display:grid;grid-template-columns: minmax(0, .9fr) minmax(320px, 1.1fr);gap:7vw;align-items:end;padding:78px 0 52px}
+.contact.open .dropdown{display:block}.dropdown a{display:block;padding:10px 11px;font-size:12px}.dropdown a:hover{background:#eee}
+.intro{display:grid;grid-template-columns:minmax(0,.9fr) minmax(320px,1.1fr);gap:7vw;align-items:end;padding:78px 0 52px}
 .kicker{font-size:10px;line-height:1.4;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin:0 0 18px}
-h1{font-size:clamp(66px,10vw,128px);line-height:.82;letter-spacing:-.095em;font-weight:900;margin:0}
-.blue-dot{color:var(--blue)}
-.intro-copy{padding:0 0 4px}
-.lead{font-size:clamp(17px,1.8vw,22px);line-height:1.45;letter-spacing:-.035em;margin:0 0 14px;font-weight:500}
+h1{font-size:clamp(66px,10vw,128px);line-height:.82;letter-spacing:-.095em;font-weight:900;margin:0}.blue-dot{color:var(--blue)}
+.intro-copy{padding:0 0 4px}.lead{font-size:clamp(17px,1.8vw,22px);line-height:1.45;letter-spacing:-.035em;margin:0 0 14px;font-weight:500}
 .intro-copy p:not(.lead){font-size:14px;line-height:1.75;color:#555;margin:0;max-width:680px}
-
-.feature-image{margin:0 0 68px}
-.feature-image img{display:block;width:100%;height:clamp(250px,33vw,470px);object-fit:cover;object-position:center;border-radius:8px;background:#e5e5e5}
+.feature-image{margin:0 0 68px}.feature-image img{display:block;width:100%;height:auto;aspect-ratio:2.4/1;object-fit:cover;object-position:center;border-radius:8px;background:#e5e5e5}
 .image-caption{display:flex;justify-content:space-between;gap:20px;margin-top:10px;font-size:9px;line-height:1.4;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#777}
-
 .info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:26px;margin-bottom:100px}
-.info-card{background:var(--card);border-radius:14px;padding:28px 26px;min-height:235px}
+.info-card{background:var(--card);border-radius:14px;padding:26px 26px 22px;min-height:235px;display:flex;flex-direction:column}
 .info-card h2{font-size:clamp(22px,2.4vw,31px);letter-spacing:-.065em;line-height:1;margin:0 0 24px;font-weight:850}
 .info-card p,.info-card li{font-size:13px;line-height:1.8;color:#555}
-.info-card p{margin:0 0 12px}
-.info-card ul{list-style:none;padding:0;margin:0}
-.info-card li{margin:0 0 5px}
-.info-card strong{color:var(--ink);font-weight:650}
-.approach-item{margin-bottom:18px}
-.approach-item:last-child{margin-bottom:0}
-.approach-item strong{display:block;font-size:13px;margin-bottom:3px}
-.approach-item span{display:block;font-size:12px;line-height:1.65;color:#555}
-
-footer{border-top:1px solid var(--line);padding:25px 0 34px;display:flex;justify-content:space-between;font-size:10px;color:#777}
-footer strong{color:var(--blue);font-size:15px;letter-spacing:-.7px;font-weight:900}
-
-@media(max-width:800px){
-  .intro{grid-template-columns:1fr;gap:28px;padding:62px 0 38px}
-  .intro-copy{max-width:650px}
-  .feature-image{margin-bottom:48px}
-  .info-grid{grid-template-columns:1fr;gap:12px;margin-bottom:70px}
-  .info-card{min-height:0}
-}
-@media(max-width:560px){
-  .wrap{width:calc(100% - 32px)}
-  header{height:70px}
-  .logo{font-size:24px;letter-spacing:-1.6px}
-  nav{gap:17px;font-size:11px}
-  .intro{padding:55px 0 34px}
-  h1{font-size:76px}
-  .lead{font-size:17px}
-  .intro-copy p:not(.lead){font-size:13px}
-  .feature-image img{height:260px;border-radius:6px}
-  .image-caption{font-size:8px}
-  .info-card{padding:24px 21px}
-}
+.details-list{display:grid;grid-template-columns:66px 1fr;gap:10px 10px;margin:0}
+.details-list dt{font-size:10px;font-weight:700;color:#666}
+.details-list dd{font-size:11px;line-height:1.55;margin:0;color:#333}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:0}
+.pill{display:inline-flex;align-items:center;border:1px solid #d2d2d2;border-radius:999px;padding:7px 10px;font-size:10px;line-height:1;font-weight:650;color:#333;background:#efefef;white-space:nowrap}
+.approach-list{display:grid;gap:9px}
+.approach-item{font-size:11px;line-height:1.6;color:#444}
+.approach-item strong{color:var(--blue);font-weight:750}
+.card-index{margin-top:auto;padding-top:20px;font-size:9px;line-height:1.3;font-weight:800;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+footer{border-top:1px solid var(--line);padding:25px 0 34px;display:flex;justify-content:space-between;font-size:9px;font-weight:600;letter-spacing:.04em;color:#777;text-transform:uppercase}
+@media(max-width:800px){.intro{grid-template-columns:1fr;gap:28px;padding:62px 0 38px}.intro-copy{max-width:650px}.feature-image{margin-bottom:48px}.info-grid{grid-template-columns:1fr;gap:12px;margin-bottom:70px}.info-card{min-height:0}.card-index{padding-top:22px}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}header{height:70px}.logo{font-size:24px;letter-spacing:-1.6px}nav{gap:17px;font-size:11px}.intro{padding:55px 0 34px}h1{font-size:76px}.lead{font-size:17px}.intro-copy p:not(.lead){font-size:13px}.feature-image img{height:260px;border-radius:6px}.image-caption{font-size:8px}.info-card{padding:24px 21px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <a class="logo" href="index.html">alvaro gl</a>
-    <nav aria-label="Main navigation">
-      <a href="work.html">Work</a>
-      <a href="about.html" class="active" aria-current="page">About</a>
-      <div class="contact" id="contactMenu">
-        <button class="contact-toggle" type="button" aria-expanded="false">Contact</button>
-        <div class="dropdown">
-          <a href="mailto:byalvarogl@gmail.com">Email ↗</a>
-          <a href="https://www.instagram.com/byalvaro.gl/" target="_blank" rel="noopener">Instagram ↗</a>
-        </div>
+<header>
+  <a class="logo" href="index.html">alvaro gl</a>
+  <nav aria-label="Main navigation">
+    <a href="work.html">Work</a>
+    <a href="about.html" class="active" aria-current="page">About</a>
+    <div class="contact" id="contactMenu">
+      <button class="contact-toggle" type="button" aria-expanded="false">Contact</button>
+      <div class="dropdown">
+        <a href="mailto:byalvarogl@gmail.com">Email ↗</a>
+        <a href="https://www.instagram.com/byalvaro.gl/" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="intro">
-      <div>
-        <p class="kicker">01 · Introduction</p>
-        <h1>About<span class="blue-dot">.</span></h1>
-      </div>
-      <div class="intro-copy">
-        <p class="lead">Hi, I’m Álvaro GL. I’m a filmmaker and editor based in Madrid.</p>
-        <p>I work across editing, postproduction and creative direction, with a focus on narrative, commercial and music projects. I’m interested in the way a story is experienced, and how image, sound and rhythm shape that experience.</p>
-      </div>
-    </section>
-
-    <figure class="feature-image">
-      <img src="about.jpg" alt="Behind the scenes on a film set">
-      <figcaption class="image-caption">
-        <span>Behind the scenes</span>
-        <span>Madrid · Film set</span>
-      </figcaption>
-    </figure>
-
-    <section class="info-grid" aria-label="About details">
-      <article class="info-card">
-        <h2>Details.</h2>
-        <ul>
-          <li><strong>Based in</strong> — Madrid, Spain</li>
-          <li><strong>Education</strong> — Filmmaking · TAI (URJC)</li>
-          <li><strong>Focus</strong> — Editing · Postproduction · Direction · VFX · Sound Design</li>
-          <li><strong>Languages</strong> — Spanish · English</li>
-        </ul>
-      </article>
-
-      <article class="info-card">
-        <h2>Software.</h2>
-        <ul>
-          <li>Avid Media Composer</li>
-          <li>DaVinci Resolve</li>
-          <li>Premiere Pro</li>
-          <li>After Effects</li>
-          <li>Nuke</li>
-          <li>Pro Tools</li>
-          <li>Photoshop</li>
-        </ul>
-      </article>
-
-      <article class="info-card">
-        <h2>Approach.</h2>
-        <div class="approach-item">
-          <strong>Narrative.</strong>
-          <span>Story, rhythm and emotion.</span>
-        </div>
-        <div class="approach-item">
-          <strong>Aesthetic.</strong>
-          <span>A clean, contemporary visual language.</span>
-        </div>
-        <div class="approach-item">
-          <strong>Detail.</strong>
-          <span>Precision in every stage of postproduction.</span>
-        </div>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <strong>alvaro gl</strong>
-    <span>© 2026</span>
-  </footer>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="intro">
+  <div><p class="kicker">01 · Introduction</p><h1>About<span class="blue-dot">.</span></h1></div>
+  <div class="intro-copy">
+    <p class="lead">Hi, I’m Álvaro GL. I’m a filmmaker and editor based in Madrid.</p>
+    <p>I work across editing, postproduction and creative direction, with a focus on narrative, commercial and music projects. I’m interested in the way a story is experienced, and how image, sound and rhythm shape that experience.</p>
+  </div>
+</section>
+<figure class="feature-image">
+  <img src="about-photo.webp" alt="Behind the scenes on a film set">
+  <figcaption class="image-caption"><span>Behind the scenes</span><span>Madrid · Film set</span></figcaption>
+</figure>
+<section class="info-grid" aria-label="About details">
+  <article class="info-card">
+    <h2>Details.</h2>
+    <dl class="details-list">
+      <dt>Based in</dt><dd>Madrid, Spain</dd>
+      <dt>Education</dt><dd>Filmmaking · TAI (URJC)</dd>
+      <dt>Focus</dt><dd>Editing · Postproduction · Direction · VFX · Sound Design</dd>
+    </dl>
+    <div class="card-index">02 · Profile</div>
+  </article>
+  <article class="info-card">
+    <h2>Software.</h2>
+    <div class="pills">
+      <span class="pill">Avid Media Composer</span><span class="pill">DaVinci Resolve</span>
+      <span class="pill">Premiere Pro</span><span class="pill">After Effects</span>
+      <span class="pill">Nuke</span><span class="pill">Pro Tools</span>
+    </div>
+    <div class="card-index">03 · Tools</div>
+  </article>
+  <article class="info-card">
+    <h2>Approach.</h2>
+    <div class="approach-list">
+      <div class="approach-item"><strong>/ Narrative</strong> · Story, rhythm and emotion.</div>
+      <div class="approach-item"><strong>/ Aesthetic</strong> · A clean, contemporary visual language.</div>
+      <div class="approach-item"><strong>/ Detail</strong> · Precision in every stage of postproduction.</div>
+    </div>
+    <div class="card-index">04 · Creative approach</div>
+  </article>
+</section>
+</main>
+<footer><span>Álvaro GL © 2026</span><span>Filmmaker · Editor · Postproduction</span></footer>
 </div>
-
 <script>
-const menu=document.getElementById('contactMenu');
-const toggle=menu.querySelector('.contact-toggle');
-toggle.addEventListener('click',()=>{
-  const open=menu.classList.toggle('open');
-  toggle.setAttribute('aria-expanded',String(open));
-});
-document.addEventListener('click',e=>{
-  if(!menu.contains(e.target)){
-    menu.classList.remove('open');
-    toggle.setAttribute('aria-expanded','false');
-  }
-});
+const menu=document.getElementById('contactMenu'),toggle=menu.querySelector('.contact-toggle');
+toggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+document.addEventListener('click',e=>{if(!menu.contains(e.target)){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});
 </script>
 </body>
 </html>
